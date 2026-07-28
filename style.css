@@ -1,0 +1,118 @@
+* {
+ margin: 0;
+ padding: 0% ;
+ box-sizing: border-box;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+ 
+}
+
+body{
+    background-color: #f4ece1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.todo-card{
+    background-color: #fff9f0;
+    width: 100%;
+    max-width: 380px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 25px rgba(67, 42, 26, 0.15);
+}
+
+.title{
+    color: #4a2c11;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+#task-input:focus {
+    border-style: solid;
+    border-color: #4a2c11;
+}
+
+.input-container{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#task-input{
+    flex: 1;
+    padding: 12px 15px ;
+    border: 2px  dashed #8c6d53 ;
+    border-radius: 12px ;
+    background-color: #fceee3;
+    color: #4a2c11;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3 ;
+
+}
+
+#task-list{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap : 12px ;
+}
+
+.task-item{
+    background-color: #fceee3;
+    padding: 12px 16px;
+    border-radius: 12px ;
+    display: flex ;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.actions{
+    display: flex ;
+    gap: 8px;
+}
+
+.check-btn , .delete-btn{
+    border: none;
+    background-color: transparent;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 5px ;
+    
+}
+
+.check-btn:hover{
+    background-color: #98ffbf ;
+    border-radius: 15px;
+}
+.delete-btn:hover{
+    background-color: #fc8376 ;
+    border-radius: 15px;
+    opacity: 0.9;
+}
+#add-btn{
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    font-size: 24px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+#add-btn:hover{
+    background-color: #4a2c11;
+    transform: scale(1.05);
+}
+
+.task-item.completed span {
+    text-decoration: line-through; 
+    color: #a0a0a0;              
+}
